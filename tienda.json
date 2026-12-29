@@ -1,0 +1,369 @@
+{
+  "nombre": "Bella Benedetta",
+  "url": "https://lorjosh.github.io/bella-benedetta/",
+  "borrador": true,
+  "avisoBorrador": "Borrador para revisar: faltan los precios de Onorata y las fotos originales.",
+  "seo": {
+    "titulo": "Bella Benedetta | Ropa femenina y papelería devocional",
+    "descripcion": "Colección Onorata: blusas, tops y sets en talla única, bajo pedido. También agendas devocionales, planners, carteras y regalos con propósito. Pide por WhatsApp."
+  },
+  "whatsapp": "",
+  "chat": "https://wa.link/r7bzpd",
+  "llegada": "2027-01-15",
+  "redes": {
+    "Instagram": "https://www.instagram.com/bellabenedetta.co/",
+    "Facebook": "https://www.facebook.com/bellabenedetta.co/",
+    "Linktree": "https://linktr.ee/BELLABENEDETTA"
+  },
+  "comunidad": {
+    "canal": "https://whatsapp.com/channel/0029VafkdSvIN9ix6xROP62I",
+    "oracion": "https://chat.whatsapp.com/EFtotsyWiaT7ZAiSA7dmGL"
+  },
+  "colores": {
+    "tinta": "#46185f",
+    "morado": "#5b2478",
+    "naranja": "#f7941d",
+    "rosa": "#d61c74",
+    "aqua": "#8fdfd4",
+    "lila": "#e6c8ee",
+    "amarillo": "#f8e06a",
+    "suave": "#6d5180"
+  },
+  "anuncios": [
+    "Diseños exclusivos",
+    "Onorata bajo pedido",
+    "Pide por WhatsApp",
+    "Último par de Zhara Lemon, talla 37"
+  ],
+  "portada": [
+    {
+      "producto": "amarilla",
+      "fondo": "#5b2478",
+      "mancha": "#d61c74",
+      "detalle": "#8fdfd4"
+    },
+    {
+      "producto": "set",
+      "fondo": "#f7941d",
+      "mancha": "#f8bd74",
+      "detalle": "#d61c74"
+    },
+    {
+      "producto": "azul",
+      "fondo": "#ec4f98",
+      "mancha": "#f7941d",
+      "detalle": "#5b2478"
+    }
+  ],
+  "acercamientos": [
+    {
+      "foto": "det-lazo",
+      "texto": "Lazos al frente",
+      "producto": "plisada"
+    },
+    {
+      "foto": "det-puno",
+      "texto": "Puños para amarrar",
+      "producto": "amarilla"
+    },
+    {
+      "foto": "det-encaje",
+      "texto": "Borde de encaje",
+      "producto": "encaje"
+    },
+    {
+      "foto": "det-costura",
+      "texto": "Costura en contraste",
+      "producto": "set"
+    }
+  ],
+  "ocasiones": {
+    "Tu tiempo con Dios": [
+      "planner",
+      "agenda",
+      "cuaderno",
+      "salmos"
+    ],
+    "Para regalar": [
+      "agenda",
+      "salmos",
+      "dorcas",
+      "florece"
+    ],
+    "Para tu look": [
+      "dorcas",
+      "zhara",
+      "florece"
+    ]
+  },
+  "kit": {
+    "nombre": "Arma tu kit devocional",
+    "productos": [
+      "agenda",
+      "cuaderno",
+      "salmos"
+    ]
+  },
+  "versiculo": {
+    "texto": "Tú eres el Dios que me ve",
+    "cita": "Génesis 16:13"
+  },
+  "productos": [
+    {
+      "id": "azul",
+      "nombre": "Top azul de espalda descubierta",
+      "categoria": "Tops",
+      "precio": null,
+      "fotos": [
+        {
+          "archivo": "azul",
+          "texto": "Frente"
+        },
+        {
+          "archivo": "azul-espalda",
+          "texto": "Espalda"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}",
+        "Se amarra atrás con un lazo"
+      ],
+      "combina": [
+        "dorcas",
+        "amarilla"
+      ]
+    },
+    {
+      "id": "amarilla",
+      "nombre": "Blusa amarilla de manga globo",
+      "categoria": "Blusas",
+      "precio": null,
+      "fotos": [
+        {
+          "archivo": "amarilla",
+          "texto": "Frente"
+        },
+        {
+          "archivo": "amarilla-espalda",
+          "texto": "Espalda"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}",
+        "Tela súper fresca",
+        "Diseño exclusivo"
+      ],
+      "combina": [
+        "dorcas",
+        "encaje"
+      ]
+    },
+    {
+      "id": "encaje",
+      "nombre": "Top negro con encaje",
+      "categoria": "Tops",
+      "precio": null,
+      "fotos": [
+        {
+          "archivo": "encaje",
+          "texto": "Frente"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}",
+        "Borde de encaje"
+      ],
+      "combina": [
+        "plisada",
+        "dorcas"
+      ]
+    },
+    {
+      "id": "set",
+      "nombre": "Set negro de top y short",
+      "categoria": "Sets",
+      "precio": null,
+      "fotos": [
+        {
+          "archivo": "set-negro",
+          "texto": "Frente"
+        }
+      ],
+      "detalles": [
+        "Top y short con costuras en contraste",
+        "Talla y fecha de llegada por confirmar"
+      ],
+      "combina": [
+        "manga",
+        "dorcas"
+      ]
+    },
+    {
+      "id": "plisada",
+      "nombre": "Blusa plisada con lazos",
+      "categoria": "Blusas",
+      "precio": null,
+      "colores": true,
+      "etiqueta": "2 colores",
+      "fotos": [
+        {
+          "archivo": "plisada-blanca",
+          "texto": "Blanca"
+        },
+        {
+          "archivo": "plisada-azul",
+          "texto": "Azul"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}",
+        "Tela fresca",
+        "Diseño exclusivo"
+      ],
+      "combina": [
+        "encaje",
+        "dorcas"
+      ]
+    },
+    {
+      "id": "strapless",
+      "nombre": "Strapless negro con escote blanco",
+      "categoria": "Tops",
+      "precio": null,
+      "fotos": [
+        {
+          "archivo": "strapless",
+          "texto": "Frente"
+        },
+        {
+          "archivo": "strapless-espalda",
+          "texto": "Espalda"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}",
+        "Tela fresca"
+      ],
+      "combina": [
+        "manga",
+        "dorcas"
+      ]
+    },
+    {
+      "id": "manga",
+      "nombre": "Blusa blanca de manga globo",
+      "categoria": "Blusas",
+      "precio": null,
+      "ancha": true,
+      "fotos": [
+        {
+          "archivo": "manga-blanca",
+          "texto": "Frente"
+        },
+        {
+          "archivo": "manga-blanca-espalda",
+          "texto": "Espalda"
+        }
+      ],
+      "detalles": [
+        "Talla única",
+        "{llegada}"
+      ],
+      "combina": [
+        "strapless",
+        "dorcas"
+      ]
+    },
+    {
+      "id": "dorcas",
+      "nombre": "Cartera Dorcas Piton",
+      "precio": 260000,
+      "resumen": "100% cuero, 23 x 16 x 11",
+      "fotos": [
+        {
+          "archivo": "dorcas",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "zhara",
+      "nombre": "Zhara Lemon",
+      "precio": 110000,
+      "resumen": "Liquidación, talla 37, cuero",
+      "maximo": 1,
+      "etiqueta": "Último par",
+      "fotos": [
+        {
+          "archivo": "zhara",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "florece",
+      "nombre": "Camiseta Florece negra",
+      "precio": 68000,
+      "resumen": "Oversized, talla única, 100% algodón",
+      "fotos": [
+        {
+          "archivo": "florece",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "planner",
+      "nombre": "Planner",
+      "precio": 115000,
+      "resumen": "Planificación práctica con devocionales",
+      "fotos": [
+        {
+          "archivo": "planner",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "nombre": "Agenda Devocional",
+      "precio": 115000,
+      "resumen": "Reflexiones diarias y espacio para escribir",
+      "fotos": [
+        {
+          "archivo": "agenda",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "cuaderno",
+      "nombre": "Cuaderno de Apuntes Bíblicos",
+      "precio": 40000,
+      "resumen": "Para tus prédicas o devocionales diarios",
+      "fotos": [
+        {
+          "archivo": "cuaderno",
+          "texto": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "salmos",
+      "nombre": "Tarjetas Salmos",
+      "precio": 35000,
+      "resumen": "25 tarjetas con afirmaciones de los Salmos",
+      "fotos": [
+        {
+          "archivo": "salmos",
+          "texto": "Foto"
+        }
+      ]
+    }
+  ]
+}

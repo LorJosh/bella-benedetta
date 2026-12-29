@@ -1,0 +1,1 @@
+{"name":"bella-benedetta","private":true,"type":"module","scripts":{"build":"node build.mjs","ver":"python3 -m http.server 8080 -d docs"},"devDependencies":{"@fontsource-variable/urbanist":"^5.2.5","@fontsource/caveat":"^5.2.5","@fontsource/gloock":"^5.2.5","sharp":"^0.35.6"}}
