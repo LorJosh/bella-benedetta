@@ -1,27 +1,32 @@
 <a class="salta" href="#onorata">Ir a las prendas</a>
 {{aviso}}
+<noscript><p class="draft">Para armar tu pedido activa JavaScript, o <a href="{{chat}}">escríbenos por WhatsApp</a>.</p></noscript>
 <div class="tick"><div>{{cinta}}</div></div>
 <header><button class="ic" id="mb" aria-label="Menú">{{i-menu}}</button><a class="logo" href="#inicio">{{nombre}}</a>
-<nav aria-label="Principal"><a href="#onorata">Onorata</a><a href="#catalogo">Más productos</a><a href="#como">Cómo pedir</a><a href="#bellamia">BellaMia</a></nav>
+<nav aria-label="Principal"><a href="#onorata">Onorata</a><a href="#looks">Looks</a><a href="#catalogo">Más productos</a><a href="#oraciones">Oraciones</a><a href="#como">Cómo pedir</a><a href="#bellamia">BellaMia</a></nav>
 <button class="ic" id="sb" aria-label="Buscar">{{i-buscar}}</button><button class="ic" id="open" aria-label="Mi pedido">{{i-bolsa}}<b id="n"></b></button></header>
 <main>
 <section class="hero" id="inicio" aria-label="Colección Onorata">{{laminas}}
 <div class="ht"><h1><span class="tag">Colección</span> <span class="tag b">Onorata</span></h1><p class="hand">diseños exclusivos, bajo pedido</p><a class="btn w" href="#onorata">Ver las prendas</a></div>
-<div class="ctl"><button id="pz" aria-label="Pausar">{{i-pausa}}</button>{{puntos}}</div></section>
+<div class="ctl"><button id="pz" aria-label="Pausar animaciones">{{i-pausa}}</button>{{puntos}}</div></section>
 {{llegada}}
 <section class="band"><h2 class="c">¿Qué estás buscando?</h2><div class="cats">{{cats}}</div></section>
 <section class="band ono" id="onorata"><div class="top"><h2>Onorata</h2><div class="chips" id="chips" role="group" aria-label="Filtrar prendas">{{chips}}</div></div><div class="grid" id="grid">{{grid}}</div></section>
 <section class="band det"><h2 class="c">Mira los detalles de cerca</h2><div class="strip" id="strip" tabindex="0" role="group" aria-label="Detalles de las prendas">{{cerca}}</div></section>
+<section class="band lk" id="looks"><h2 class="c">Un look para cada plan</h2><div class="looks">{{looks}}</div></section>
 <section class="band" id="catalogo"><div class="top"><h2>Más de {{nombre}}</h2><div class="chips" id="uses" role="group" aria-label="Elegir por ocasión">{{usos}}</div></div><div class="list" id="list">{{list}}</div><div class="kit">{{kit}}</div></section>
-<section class="band vs"><blockquote>{{verso}}</blockquote><p class="hand">{{cita}}</p></section>
+<section class="band pal" id="palabra"><h2 class="c">Una palabra para hoy</h2><p class="c">Elige una tarjeta y voltéala.</p><div class="nps" id="nps" aria-live="polite">{{naipes}}</div><div class="bs"><button class="btn o" id="mix">Barajar</button><button class="btn" data-item="{{salprod}}">Ver las Tarjetas Salmos</button></div><p class="c nota">Versículos de la {{version}}.</p></section>
 <section class="band how" id="como"><h2 class="c">Pides por WhatsApp, como siempre</h2><ol><li><h3>Elige</h3><p>Agrega a tu pedido las prendas y los productos que quieras.</p></li><li><h3>Envía</h3><p>La página escribe el mensaje por ti y abre el chat de la tienda.</p></li><li><h3>Confirma</h3><p>Jeral te responde con el precio, el pago y la entrega.</p></li></ol></section>
-<section class="band com" id="bellamia"><div><figure>{{jeral}}</figure><div><p class="hand">Oración, Palabra y comunidad</p><h2>BellaMia, un espacio para mujeres rendidas a Dios</h2><p>Detrás de Bella Benedetta está Jeraldine Shilatrah: esposa, mamá y emprendedora. Únete a su comunidad y a sus espacios de oración.</p><div class="bs"><a class="btn" href="{{canal}}" target="_blank" rel="noopener">Seguir el canal BellaMia</a><a class="btn w" href="{{oracion}}" target="_blank" rel="noopener">Entrar a Tiempo Divino</a></div></div></div></section>
+<section class="band faq" id="preguntas"><h2>Preguntas frecuentes</h2><div>{{preguntas}}</div></section>
+<section class="band ora" id="oraciones"><h2 class="c">¿Cómo está tu corazón hoy?</h2><p class="c">Oraciones de nuestra serie «5 días orando por tu corazón».</p><div class="orc">{{oraciones}}</div></section>
+<section class="band vs"><blockquote>{{verso}}</blockquote><p class="hand">{{cita}}</p></section>
+<section class="band com" id="bellamia"><div><figure>{{jeral}}</figure><div><p class="hand">Oración, Palabra y comunidad</p><h2>BellaMia, un espacio para mujeres rendidas a Dios</h2><p>Detrás de Bella Benedetta está Jeraldine Shilatrah: esposa, mamá y emprendedora. Únete a su comunidad y a sus espacios de oración.{{seguidores}}</p><div class="bs"><a class="btn" href="{{canal}}" target="_blank" rel="noopener">Seguir el canal BellaMia</a><a class="btn w" href="{{oracion}}" target="_blank" rel="noopener">Entrar a Tiempo Divino</a></div></div></div></section>
 </main>
-<footer><a class="logo" href="#inicio">{{nombre}}</a>{{redes}}</footer>
+<footer><a class="logo" href="#inicio">{{nombre}}</a>{{redes}}<a href="https://www.sic.gov.co/" target="_blank" rel="noopener">Superintendencia de Industria y Comercio</a>{{legal}}</footer>
 <a class="wa" id="chat" href="{{chat}}" target="_blank" rel="noopener" aria-label="Escribir a la tienda por WhatsApp">{{i-wa}}</a>
 <dialog id="item" aria-label="Detalle del producto"></dialog>
 <dialog id="find" aria-labelledby="fh"><button class="x" data-close aria-label="Cerrar">{{i-x}}</button><div class="tx"><h2 id="fh">Buscar</h2><input id="qs" type="search" aria-label="Buscar productos" placeholder="Blusa, agenda, cartera"><div id="res" aria-live="polite"></div></div></dialog>
-<dialog id="menu" aria-label="Menú"><button class="x" data-close aria-label="Cerrar">{{i-x}}</button><div class="tx"><p class="hand">Menú</p><a href="#onorata">Onorata</a><a href="#catalogo">Más productos</a><a href="#como">Cómo pedir</a><a href="#bellamia">BellaMia</a></div></dialog>
+<dialog id="menu" aria-label="Menú"><button class="x" data-close aria-label="Cerrar">{{i-x}}</button><div class="tx"><p class="hand">Menú</p><a href="#onorata">Onorata</a><a href="#looks">Looks</a><a href="#catalogo">Más productos</a><a href="#palabra">Una palabra para hoy</a><a href="#oraciones">Oraciones</a><a href="#como">Cómo pedir</a><a href="#preguntas">Preguntas</a><a href="#bellamia">BellaMia</a></div></dialog>
 <dialog id="cart" aria-labelledby="ct"><button class="x" data-close aria-label="Cerrar">{{i-x}}</button>
-<div class="tx"><h2 id="ct">Mi pedido</h2><div id="items"></div><div id="who"><label for="name">Tu nombre</label><input id="name" autocomplete="name" maxlength="80"><label for="city">Ciudad de entrega</label><input id="city" autocomplete="address-level2" maxlength="80"><label class="ck" for="gift"><input type="checkbox" id="gift">Es para regalo</label><div id="gw" hidden><label for="note">Dedicatoria (opcional)</label><input id="note" maxlength="160"></div></div></div>
-<div class="pay" id="pay"><div class="tot"><span>Subtotal con precio</span><span id="tot"></span></div><p id="pend"></p><a class="btn" id="wa" target="_blank" rel="noopener"></a><p id="nowa" role="status"></p></div></dialog>
+<div class="tx"><h2 id="ct">Mi pedido</h2><div id="items"></div><div class="aux"><button data-close id="mas">Seguir viendo</button><button id="vac">Vaciar pedido</button></div><div id="who"><label for="name">Tu nombre</label><input id="name" autocomplete="name" maxlength="80"><label for="city">Ciudad de entrega</label><input id="city" autocomplete="address-level2" maxlength="80"><label class="ck" for="gift"><input type="checkbox" id="gift">Es para regalo</label><div id="gw" hidden><label for="note">Dedicatoria (opcional)</label><input id="note" maxlength="160"></div></div></div>
+<div class="pay" id="pay"><div class="tot"><span>Subtotal con precio</span><span id="tot"></span></div><p id="pend"></p><a class="btn" id="wa" target="_blank" rel="noopener"></a><p id="nowa" role="status"></p><details id="msg"><summary>Ver el mensaje</summary><pre id="txt" tabindex="0"></pre></details></div></dialog>

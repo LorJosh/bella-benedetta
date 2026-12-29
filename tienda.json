@@ -108,6 +108,146 @@
     "texto": "Tú eres el Dios que me ve",
     "cita": "Génesis 16:13"
   },
+  "seguidores": "16,5 mil",
+  "legal": {
+    "razonSocial": "",
+    "nit": "",
+    "direccion": "",
+    "telefono": "",
+    "correo": ""
+  },
+  "looks": [
+    {
+      "nombre": "Para ir a la iglesia",
+      "foto": "manga-blanca",
+      "texto": "Blusa de manga globo y un cuaderno para anotar la prédica.",
+      "productos": [
+        "manga",
+        "cuaderno"
+      ]
+    },
+    {
+      "nombre": "Para planear tu semana",
+      "foto": "amarilla",
+      "texto": "Color, tela fresca y tu planner sobre la mesa.",
+      "productos": [
+        "amarilla",
+        "planner"
+      ]
+    },
+    {
+      "nombre": "Para una cena especial",
+      "foto": "strapless",
+      "texto": "Negro con escote blanco y cartera en cuero.",
+      "productos": [
+        "strapless",
+        "dorcas"
+      ]
+    }
+  ],
+  "oraciones": [
+    {
+      "titulo": "Si has sido herida",
+      "cita": "Salmos 147:3",
+      "texto": [
+        "Señor, vengo a Ti con lo que dolió, con lo que aún pesa en mi corazón. Tú dices que sanas a los quebrantados y vendas sus heridas.",
+        "Así que hoy pongo delante de Ti lo que se rompió en mí. Sana lo que no he sabido soltar y hazme nueva desde adentro."
+      ]
+    },
+    {
+      "titulo": "Si alguien te rechazó",
+      "cita": "Jeremías 31:3",
+      "texto": [
+        "Padre, cuando me he sentido no elegida, recuérdame que Tú me amas con amor eterno.",
+        "Que mi valor no dependa de quien se fue, sino de quien me llamó suya. Enséñame a verme como Tú me ves y a descansar en Tu fidelidad."
+      ]
+    },
+    {
+      "titulo": "Si alguien te abandonó",
+      "cita": "Hebreos 13:5",
+      "texto": [
+        "Señor, en los momentos donde me sentí sola, recuérdame que Tú has dicho que no me dejarás ni me desampararás.",
+        "Abrázame con Tu presencia y enséñame a confiar en que Tú permaneces, aun cuando todo lo demás cambia."
+      ]
+    },
+    {
+      "titulo": "Si te traicionaron",
+      "cita": "Proverbios 4:23",
+      "texto": [
+        "Dios, hoy guardo mi corazón delante de Ti, como Tú me lo enseñas.",
+        "Sana la desconfianza que quedó en mí y límpiame de toda amargura. Enséñame a perdonar sin endurecerme y a seguir amando desde Tu verdad."
+      ]
+    }
+  ],
+  "salmos": {
+    "version": "Reina-Valera 1909",
+    "producto": "salmos",
+    "versos": [
+      [
+        "Jehová es mi pastor; nada me faltará.",
+        "Salmos 23:1"
+      ],
+      [
+        "En el día que temo, yo en ti confío.",
+        "Salmos 56:3"
+      ],
+      [
+        "Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+        "Salmos 121:2"
+      ],
+      [
+        "Este es el día que hizo Jehová: nos gozaremos y alegraremos en él.",
+        "Salmos 118:24"
+      ],
+      [
+        "Gustad, y ved que es bueno Jehová: dichoso el hombre que confiará en él.",
+        "Salmos 34:8"
+      ],
+      [
+        "Jehová es mi fortaleza y mi escudo: en él esperó mi corazón.",
+        "Salmos 28:7"
+      ],
+      [
+        "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.",
+        "Salmos 46:1"
+      ],
+      [
+        "Maravillosas son tus obras.",
+        "Salmos 139:14"
+      ],
+      [
+        "Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?",
+        "Salmos 27:1"
+      ]
+    ]
+  },
+  "preguntas": [
+    {
+      "p": "¿Qué talla son las prendas?",
+      "r": "Las prendas Onorata son talla única, y la talla del set negro está por confirmar. Si no sabes cómo te quedaría una, pregunta por sus medidas en WhatsApp."
+    },
+    {
+      "p": "¿Cuándo llega mi pedido?",
+      "r": "Las prendas Onorata son bajo pedido y llegan el {fecha}. Para los demás productos, Jeral te confirma la entrega en el chat.",
+      "luego": "Las prendas Onorata son bajo pedido. Jeral te confirma la fecha de entrega en el chat."
+    },
+    {
+      "p": "¿Cómo pago?",
+      "r": "Esta página no recibe pagos ni pide datos de tarjeta. Jeral te confirma el total y los medios de pago en el chat."
+    },
+    {
+      "p": "¿Cuánto cuesta el envío?",
+      "r": "Escribe tu ciudad en el pedido y Jeral te confirma el costo en el chat."
+    },
+    {
+      "p": "¿Puedo enviarlo como regalo?",
+      "r": "Marca \"Es para regalo\" en tu pedido y escribe la dedicatoria. Jeral te cuenta qué opciones de empaque hay."
+    },
+    {
+      "p": "¿Qué pasa con mis datos?",
+      "r": "Tu nombre, ciudad y pedido se guardan solo en tu navegador hasta que envías el mensaje. Esta página no los recibe."
+    }
+  ],
   "productos": [
     {
       "id": "azul",

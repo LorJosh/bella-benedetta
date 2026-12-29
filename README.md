@@ -15,6 +15,9 @@ Casi todo está en [`tienda.json`](tienda.json):
 | `llegada` | Fecha `AAAA-MM-DD`. Alimenta la cuenta regresiva, que se oculta sola al pasar. Déjala vacía si no aplica. |
 | `borrador` | `true` muestra el aviso y pide a Google que no indexe. Cámbialo a `false` al lanzar. |
 | `url` | Dirección del sitio. Cámbiala si usas dominio propio. |
+| `looks`, `oraciones`, `salmos`, `preguntas` | Contenido de esas secciones. |
+| `legal` | Razón social, NIT, dirección, teléfono y correo. Aparecen en el pie de página al llenarlos. |
+| `seguidores` | Cifra de Instagram. Actualízala de vez en cuando o déjala vacía. |
 | `anuncios`, `portada`, `ocasiones`, `kit`, `colores`, `seo` | Textos de la cinta, prendas de portada, filtros, paquete, paleta y datos para buscadores. |
 
 Las fotos van en `fotos/` como `.jpg`, idealmente de 1200 px de ancho o más. El nombre del archivo es el que se usa en `tienda.json`.
