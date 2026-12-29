@@ -89,7 +89,7 @@ const agregar = (id, c, desde) => {
 const ver = (id, i = 0) => {
   const p = by(id), D = $('item'); if (!p) return;
   D.innerHTML = `<button class="x" data-close aria-label="Cerrar">${icono(I.x)}</button><div class="in"><div class="zm">${foto(p.fotos[i].archivo, `${p.nombre}. Toca para ampliar`, '(max-width:640px) 95vw, 520px', 'ya')}</div><div class="tx"><h2>${esc(p.nombre)}</h2><p class="pr">${precio(p)}</p>${V.lista(p)}${p.fotos.length > 1 ? `<div class="th">${p.fotos.map((f, j) => `<button data-item="${id}" data-i="${j}" aria-pressed="${j === i}">${foto(f.archivo, '', '80px')}${esc(f.texto)}</button>`).join('')}</div>` : ''}<div class="acc"><button class="btn" data-add="${id}" data-c="${p.colores ? esc(p.fotos[i].texto) : ''}">${p.colores ? `Agregar en ${esc(p.fotos[i].texto.toLowerCase())}` : 'Agregar al pedido'}</button>${WEB ? `<button class="btn o" data-link="${id}">Copiar enlace</button>` : ''}</div>${p.combina ? `<div class="mix"><h3>Completa el look</h3><ul>${p.combina.map(by).map(m => `<li>${foto(m.fotos[0].archivo, '', '54px')}<div><strong>${esc(m.nombre)}</strong><br>${precio(m)}</div><button class="plus" ${m.categoria ? 'data-item' : 'data-add'}="${m.id}" aria-label="${m.categoria ? 'Ver' : 'Agregar'} ${esc(m.nombre)}">${icono(m.categoria ? I.ir : I.mas)}</button></li>`).join('')}</ul></div>` : ''}</div></div>`;
-  if ($('find').open) $('find').close(); if (!D.open) D.showModal(); if (!i) D.scrollTop = 0;
+  if ($('find').open) $('find').close(); if (!D.open) D.showModal(); D.scrollTop = 0;
 };
 const deHash = () => { const m = location.hash.match(/^#ver-([a-z0-9-]+)$/); if (m) { ver(m[1]); history.replaceState(null, '', location.pathname); } };
 
