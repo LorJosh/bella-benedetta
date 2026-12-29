@@ -1,6 +1,6 @@
-import { T, FOTOS, WEB } from './datos.js?v=1ddfc865';
-import { crear } from './vistas.js?v=1ddfc865';
-import './fecha.js?v=1ddfc865';
+import { T, FOTOS, WEB } from './datos.js?v=6125018f';
+import { crear } from './vistas.js?v=6125018f';
+import './fecha.js?v=6125018f';
 const V = crear(T, FOTOS), { esc, by, cop, precio, icono, I, foto } = V;
 const $ = i => document.getElementById(i), $$ = s => document.querySelectorAll(s);
 const calma = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -77,7 +77,7 @@ const pintar = () => {
   $('vac').hidden = !L.length; enlace(); guardar();
 };
 const copiar = (t, si, no) => { const w = navigator.clipboard?.writeText(t); if (w) w.then(si, no); else no(); };
-$('wa').onclick = () => { if (!WA) copiar(mensaje(), () => { $('nowa').textContent = 'Pedido copiado. Pégalo en el chat de la tienda.'; }, () => { $('nowa').textContent = 'No se pudo copiar solo. Mantén presionado el mensaje para copiarlo.'; $('msg').open = true; }); };
+$('wa').onclick = () => { if (!WA) copiar(mensaje(), () => { $('nowa').textContent = 'Pedido copiado. Pégalo en el chat de la tienda.'; }, () => { $('nowa').textContent = 'No se pudo copiar solo. Mantén presionado el mensaje para copiarlo.'; $('msg').open = true; $('msg').scrollIntoView(); }); };
 const sumar = (id, c) => { const k = c ? `${id}|${c}` : id; S.cart[k] = Math.min((S.cart[k] || 0) + 1, by(id).maximo || 99); };
 const agregar = (id, c, desde) => {
   sumar(id, c); pintar();

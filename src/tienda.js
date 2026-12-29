@@ -77,7 +77,7 @@ const pintar = () => {
   $('vac').hidden = !L.length; enlace(); guardar();
 };
 const copiar = (t, si, no) => { const w = navigator.clipboard?.writeText(t); if (w) w.then(si, no); else no(); };
-$('wa').onclick = () => { if (!WA) copiar(mensaje(), () => { $('nowa').textContent = 'Pedido copiado. Pégalo en el chat de la tienda.'; }, () => { $('nowa').textContent = 'No se pudo copiar solo. Mantén presionado el mensaje para copiarlo.'; $('msg').open = true; }); };
+$('wa').onclick = () => { if (!WA) copiar(mensaje(), () => { $('nowa').textContent = 'Pedido copiado. Pégalo en el chat de la tienda.'; }, () => { $('nowa').textContent = 'No se pudo copiar solo. Mantén presionado el mensaje para copiarlo.'; $('msg').open = true; $('msg').scrollIntoView(); }); };
 const sumar = (id, c) => { const k = c ? `${id}|${c}` : id; S.cart[k] = Math.min((S.cart[k] || 0) + 1, by(id).maximo || 99); };
 const agregar = (id, c, desde) => {
   sumar(id, c); pintar();

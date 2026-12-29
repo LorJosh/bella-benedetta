@@ -81,7 +81,7 @@ const huecos = {
   llegada: V.dias() > 0 ? `<section class="eta" id="eta" aria-label="Fecha de llegada"><b id="days">Llega pronto</b><p>Pide ahora y recibe tus prendas Onorata el ${V.fecha}. Vienen en talla única.</p><a class="btn" href="#onorata">Hacer mi pedido</a></section>` : '',
   cats: porCat + `<button class="pap" data-go="catalogo">${T.productos.filter(p => !p.categoria).slice(0, 4).map(p => V.foto(p.fotos[0].archivo, '', '110px')).join('')}<span>Y más</span></button>`,
   chips: V.chips(V.categorias, 'cat', 'Todo'), grid: V.onorata(), cerca: V.cerca(), looks: V.looks(), oraciones: V.oraciones(), naipes: V.naipes(), preguntas: V.preguntas(), version: esc(T.salmos.version), salprod: T.salmos.producto,
-  seguidores: T.seguidores ? ` En Instagram ya nos siguen ${esc(T.seguidores)} personas.` : '',
+  seguidores: T.seguidores ? ` En Instagram ya nos siguen ${esc(T.seguidores).replace(' ', '&nbsp;')} personas.` : '',
   legal: Object.values(T.legal).some(Boolean) ? `<p class="legal">${[T.legal.razonSocial, T.legal.nit && 'NIT ' + T.legal.nit, T.legal.direccion, T.legal.telefono, T.legal.correo].filter(Boolean).map(esc).join(' · ')}</p>` : '', usos: V.chips(['Todo', ...Object.keys(T.ocasiones)], 'use', 'Todo'), list: V.estante(), kit: V.kit(),
   verso: esc(T.versiculo.texto), cita: esc(T.versiculo.cita), jeral: V.foto('jeraldine', 'Jeraldine Shilatrah', '200px'), canal: esc(T.comunidad.canal), oracion: esc(T.comunidad.oracion), chat: esc(T.chat),
   redes: Object.entries(T.redes).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(''),
